@@ -1,6 +1,6 @@
 # OpenShelf
 
-OpenShelf is a static, searchable directory of 22,666 links from the FMHY community index. It includes the green palette, original bookshelf illustration, and local Bodoni Moda, Fraunces and DM Sans fonts.
+OpenShelf is a static, searchable directory of 22,666 links to third-party sites. It includes the green palette, original bookshelf illustration, and local Bodoni Moda, Fraunces and DM Sans fonts.
 
 ## Run
 
@@ -26,11 +26,11 @@ The site has no build step, environment variables, authentication, API keys, bac
 | `style.css` | Responsive layouts, three themes, fonts and motion |
 | `script.js` | Search, filters, pagination, links, saved items and preferences |
 | `catalog.js` | Category and collection definitions |
-| `fmhy-links.js` | Full, locally bundled FMHY catalogue |
+| `fmhy-links.js` | Full, locally bundled link catalogue |
 | `bookplate.svg`, `icon.svg`, `texture.svg` | Original graphics |
 | `fonts/` | Self-hosted WOFF2 files and SIL Open Font License notices |
 | `.nojekyll` | Serves these files as-is on GitHub Pages |
 
 ## External links
 
-OpenShelf does not load third-party services while browsing. Listed resources are outbound links, not services integrated into this site. Opening an outbound link takes you off OpenShelf and requires internet access. The source is credited to [FreeMediaHeckYeah](https://fmhy.net/other/backups); the listings aren't independently verified. The site does not host the linked resources.
+OpenShelf does not load third-party services while browsing. Listed resources are outbound links, not services integrated into this site. Opening an outbound link takes you off OpenShelf and requires internet access. Listings aren’t independently verified. The site does not host the linked resources.

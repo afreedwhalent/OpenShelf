@@ -9,10 +9,11 @@ const categories = [
  ["gaming-tools","Gaming tools","game","Tools for games and emulation."],["video-tools","Video tools","play","Video editors, converters and utilities."],
  ["storage","Storage","archive","File storage and sharing resources."]
 ].map(([id,name,icon,desc])=>({id,name,icon,desc}));
+// Catalogue provenance (not a claim of ownership or endorsement): FMHY public Markdown export, https://fmhy.net/other/backups.
 const snapshot=window.OpenShelfFMHY;
 const resources=snapshot.rows.map(([id,name,cat,url,tags,page])=>({
- id,name,cat,url,tags:tags.length?tags:["Directory"],page,source:"FMHY",
- desc:"Listed in the FMHY community directory.",access:"Not verified",region:"Unknown",featured:false
+ id,name,cat,url,tags:tags.length?tags:["Directory"],page,
+ access:"Not verified",region:"Unknown",featured:false
 }));
 const populated=new Set(resources.map(x=>x.cat));
 const collections=[
