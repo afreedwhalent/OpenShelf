@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 370" fill="none">
+ <defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(31)"><path d="M1 0v6" stroke="#264e43" stroke-opacity=".54" stroke-width="1"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#183c34" fill-opacity=".48"/></pattern></defs>
+ <circle cx="334" cy="175" r="121" fill="#3f7c6e" fill-opacity=".43"/>
+ <circle cx="334" cy="175" r="120" stroke="#a2cebf" stroke-width="1"/>
+ <circle cx="334" cy="175" r="110" stroke="#a2cebf" stroke-dasharray="1 6" stroke-linecap="round"/>
+ <ellipse cx="302" cy="187" rx="217" ry="82" transform="rotate(-20 302 187)" stroke="#82bcad" stroke-width="1.2"/>
+ <path d="M411 107c-26 15-65 34-114 53-48 19-102 37-143 43" stroke="#d9f6ed" stroke-width="2"/>
+ <g stroke="#092d24" stroke-width="1.35" stroke-linejoin="round">
+  <path d="M196 146l38-19 38 10v141l-37 20-39-10z" fill="#26c99c"/>
+  <path d="M196 146l39 10 37-19m-37 19v142m-32-133l24 6m-24 8l24 6m-24 71l24 6" />
+  <path d="M193 170v110l-30 19-32-15V171l32-19z" fill="#81bca8"/>
+  <path d="M163 172v127m-32-128l32 12 30-13m-55 17l19 7m-19 72l19 8"/>
+  <path d="M274 115l46-23 28 10v173l-45 25-29-8z" fill="#d1f4e8"/>
+  <path d="M274 115l29 12 45-25m-45 25v173m-23-159l17 6m-17 8l17 6m-17 85l17 6"/>
+  <path d="M303 127l45-25v173l-45 25z" fill="url(#hatch)"/>
+  <path d="M348 170l35-18 35 11 35 117-37 19-34-10z" fill="#5d9f88"/>
+  <path d="M348 170l35 12 35-19m-35 19l33 117m-56-101l23 7m-19 6l24 7m-6 50l21 7" />
+  <path d="M196 146l39 10v142l-39-10z" fill="url(#dots)" stroke="none"/>
+  <path d="M116 302h349m-303 11h240" stroke-opacity=".72"/>
+ </g>
+ <path d="M441 54c-2 17-6 21-24 24 18 2 22 7 24 24 2-17 7-22 24-24-17-3-22-7-24-24zM113 122c-1 10-4 13-14 14 10 1 13 4 14 14 1-10 4-13 14-14-10-1-13-4-14-14z" fill="#06d6a0"/>
+ <path d="M409 227c20-7 60-30 72-47" stroke="#a2cebf" stroke-width="1.1" stroke-dasharray="2 5" stroke-linecap="round"/>
+ <circle cx="169" cy="97" r="3" fill="#06d6a0"/><circle cx="475" cy="154" r="2.8" fill="#a2cebf"/>
+</svg>
